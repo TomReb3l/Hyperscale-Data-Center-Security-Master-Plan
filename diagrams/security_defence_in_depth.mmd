@@ -1,0 +1,24 @@
+flowchart TB
+    A["External context and threat awareness"] --> B["Z1 Site boundary"]
+    B --> C["Z2 Controlled campus"]
+    C --> D["Z3 Controlled building"]
+    D --> E["Z4 Critical operations"]
+    E --> F["Z5 Data hall / customer areas"]
+    F --> G["Z6 High-criticality assets"]
+
+    H["Identity and access governance"] -.-> B
+    H -.-> C
+    H -.-> D
+    H -.-> E
+    H -.-> F
+    H -.-> G
+
+    I["PACS / VMS / IDS / Security Control Room"] --> J["Alarm verification and response"]
+    J --> K["Incident command and evidence"]
+    K --> L["Recovery and assurance"]
+
+    M["Life safety and emergency egress"] --- B
+    M --- C
+    M --- D
+    M --- E
+    M --- F

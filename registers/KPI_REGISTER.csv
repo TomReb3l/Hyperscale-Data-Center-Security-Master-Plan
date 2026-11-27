@@ -1,0 +1,16 @@
+﻿KPI_ID,Measure,Definition_or_Calculation,Owner,Cadence,Initial_Proposed_Target,Notes
+KPI-01,Access rights with valid owner,Approved active access rights / total active access rights,Security Manager,Monthly,100%,Target is proposed; validate source data quality
+KPI-02,Access revocation timeliness,Time from confirmed HR/contract notification to revocation,HR / Security / IT,Monthly,Within approved SLA,Set SLA based on system capability and risk
+KPI-03,Contractor record completeness,"Contractor visits with sponsor, work order and access window / total sampled",Security Operations,Monthly,≥98%,Sample-based assurance
+KPI-04,Visitor close-out compliance,Visitor credentials returned and visit closed / total visits,Security Operations,Monthly,≥99%,Investigate missing close-outs
+KPI-05,Alarm acknowledgement,Time from alarm receipt to acknowledgement,Security Operations,Monthly,Set by alarm class,Do not use one target for all alarm types
+KPI-06,Alarm dispatch performance,Time from validated alarm to dispatch decision,Security Operations,Monthly,Set by alarm class,Baseline first
+KPI-07,Critical security system availability,Available service time / scheduled service time,Security Technology Owner,Monthly,Owner-approved SLA,Separate planned maintenance and unplanned outage
+KPI-08,Critical security faults overdue,Open critical PACS/VMS/IDS faults beyond due date,Security Technology Owner,Weekly,0 overdue critical faults,Escalate risk acceptance
+KPI-09,High-risk actions overdue,High/Critical risk treatment actions past due date,Security Manager,Monthly,0 without approved exception,Track accepted risks separately
+KPI-10,Evidence record completeness,Incidents with complete evidence register / incidents sampled,Security Manager,Quarterly,≥95%,Evidence quality is more important than volume
+KPI-11,Supplier access review completion,High-risk suppliers reviewed / high-risk suppliers due,Procurement / Security,Quarterly,100%,Include subcontractor exposure where relevant
+KPI-12,Vendor remote-access closure,Approved vendor sessions closed within approved window,IT/OT Security,Monthly,100%,Exceptions require documented approval
+KPI-13,Exercise action closure,Exercise corrective actions closed by due date,Security Manager,Quarterly,≥90%,Re-test material actions
+KPI-14,Security training completion,Required personnel completing assigned training,HR / Security,Quarterly,100%,Training effectiveness should also be tested
+KPI-15,Regulatory reporting readiness,Exercises or reviews validating notification workflow,Legal / NIS2 Responsible Officer,Annual,At least one validation per year,Actual reporting obligations depend on applicability

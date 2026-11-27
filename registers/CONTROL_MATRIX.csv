@@ -1,0 +1,19 @@
+﻿Control_ID,Domain,Control_Objective,Minimum_Requirement,Primary_Owner,Evidence,Reference_Alignment,Priority
+PHY-01,Perimeter,Deter and detect unauthorised approach,"Risk-based site boundary, controlled entry, inspection and alarm response",Security / Facilities,"Inspection records, alarm tests",ISO/IEC 22237-6; NIST SP 800-53 PE,High
+PHY-02,Zoning,Restrict access by area criticality,Approved zone model and named area owners,Security Manager,"Zone register, approvals",ISO/IEC 22237-6; ISO/IEC 27002,High
+ACC-01,Access,Ensure attributable access,"Unique identity, approval, least privilege and access logging",Security / HR / IT,"Access register, audit logs",NIS2 2024/2690 Annex 11; ISO/IEC 27002,Critical
+ACC-02,Third party,Limit supplier access,"Sponsor, work order, time-bound access, escort and close-out",Security / Vendor Manager,Visitor and contractor records,NIS2 2024/2690 Annex 5 and 11,Critical
+ACC-03,Lifecycle,Remove access when no longer required,Prompt revocation after termination or role/contract change,HR / Security / IT,Offboarding evidence,NIS2 2024/2690 Annex 11,High
+VID-01,Surveillance,"Provide lawful, controlled video evidence","Purpose, access restriction, retention and export audit",Security / DPO,"VMS access logs, retention schedule",GDPR; EDPB Guidelines 3/2019,High
+IDS-01,Detection,Ensure alarms are actionable,"Alarm verification, dispatch, fault tracking and functional tests",Security Operations,Alarm and dispatch records,ISO/IEC 22237-6,High
+OPS-01,Operations,Maintain reliable security operations,"Shift handover, incident log, escalation and degraded mode",Security Manager,"Shift logs, SOPs",ISO/IEC 27001; NIST SP 800-61r3,High
+GOV-01,Governance,Assign accountable decision rights,Approved RACI and emergency authority matrix,Facility Director,Approved authority matrix,NIS2; ISO/IEC 27001,Critical
+OT-01,OT,Protect facility-control systems,"Inventory, owner, criticality and change control",OT / Facilities,"OT inventory, change records",NIST SP 800-82r3; ISA/IEC 62443,Critical
+OT-02,Remote access,Control vendor remote maintenance,"Named approval, MFA where supported, limited window and session evidence",IT/OT Security,Remote access register,"NIS2 2024/2690 Annex 5, 11",Critical
+OT-03,Recovery,Restore trusted facility configurations,Protected backups and tested restoration under OT authority,OT / Facilities,Backup and restore test records,NIST SP 800-82r3; ISO 22301,High
+IR-01,Incident,Coordinate response and evidence,"Incident command, facts/hypotheses separation and evidence register",Incident Commander,Incident records,NIST SP 800-61r3; NIS2,Critical
+BCM-01,Continuity,Understand service dependencies,"BIA, RTO/RPO and dependency owners",Service Owner / Facilities,"BIA, dependency map",ISO 22301; NIS2,High
+SUP-01,Supply chain,Manage supplier security risk,"Due diligence, security clauses, subcontractor and incident terms",Procurement / Security,"Supplier assessment, contract clauses",NIS2 2024/2690 Annex 5,High
+ASS-01,Assurance,Verify control effectiveness,"Risk-based testing, audit and corrective-action closure",Security Manager,"Test reports, action register",ISO/IEC 27001; NIS2 2024/2690,High
+PRI-01,Privacy,Protect personal data in security systems,"Lawful purpose, minimisation, retention and controlled disclosure",DPO / Legal,"DPIA where required, retention policy",GDPR; Law 4624/2019; EDPB,High
+LFS-01,Life safety,Preserve emergency egress and responder access,Approved fire/life-safety interfaces and tested emergency procedures,HSE / Facilities,"Approved design, drill records",Applicable law and engineering standards,Critical

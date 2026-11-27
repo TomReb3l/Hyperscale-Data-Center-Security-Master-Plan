@@ -1,0 +1,12 @@
+flowchart TD
+    A["Alarm / report / detection"] --> B["Security Control Room: receive and timestamp"]
+    B --> C["Verify, classify and assess life-safety impact"]
+    C --> D{"Incident threshold met?"}
+    D -- "No" --> E["Record, monitor, resolve or refer to maintenance"]
+    D -- "Yes" --> F["Notify Security Supervisor / Duty Manager"]
+    F --> G["Establish Incident Commander and technical leads"]
+    G --> H["Protect life and preserve evidence"]
+    H --> I["Proportionate containment under approved authority"]
+    I --> J["Facilities / IT-OT / HSE / Legal / DPO coordination"]
+    J --> K["Technical recovery and service-owner validation"]
+    K --> L["Close incident, lessons learned and corrective actions"]

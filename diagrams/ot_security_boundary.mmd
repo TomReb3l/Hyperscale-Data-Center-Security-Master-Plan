@@ -1,0 +1,32 @@
+flowchart LR
+    subgraph Enterprise["Enterprise IT / Security Governance"]
+      A["Identity, MFA, logging, ticketing"]
+      B["Security monitoring and incident management"]
+    end
+
+    subgraph ControlledAccess["Controlled OT Access Boundary"]
+      C["Approved remote-access gateway"]
+      D["Named vendor / engineer session"]
+      E["Change approval and session evidence"]
+    end
+
+    subgraph FacilityOT["Facility OT / Engineering Environment"]
+      F["BMS"]
+      G["EPMS"]
+      H["DCIM / environmental monitoring"]
+      I["PACS / VMS / IDS interfaces"]
+    end
+
+    A --> C
+    B --> E
+    D --> C
+    C --> E
+    E --> F
+    E --> G
+    E --> H
+    E --> I
+
+    J["Facilities / OT Engineering Authority"] --- F
+    J --- G
+    J --- H
+    J --- I

@@ -1,0 +1,16 @@
+﻿Activity,Facility_Director,Security_Manager,Security_Operations,Facilities,IT_OT_Security,HR,Procurement,Legal_DPO,HSE,Service_Owner
+Approve security policy,A,R,C,C,C,C,C,C,C,I
+Maintain security risk register,I,A/R,C,C,C,C,C,C,C,C
+Approve routine access,I,A,R,C,C,C,I,I,I,C
+Manage visitor and contractor access,I,A,R,C,C,C,C,I,C,I
+Operate security control room,I,A,R,I,C,I,I,I,C,I
+PACS/VMS/IDS technical maintenance,I,A,C,C,R,I,C,I,I,I
+BMS/EPMS technical changes,I,C,I,A/R,C,I,C,I,C,C
+OT remote access approval,I,C,I,A,R,I,C,I,I,C
+Incident command,A*,R*,R*,C,C,C,I,C,C,C
+Regulatory incident notification,A*,C,I,C,R*,I,I,R*,I,C
+CCTV disclosure,I,R,C,I,I,I,I,A/R,I,I
+Emergency evacuation,I,C,R,C,I,I,I,I,A/R,I
+Return to service,I,C,I,R,R,I,I,C,C,A
+Supplier security review,I,A,C,C,C,I,R,C,C,I
+Exercise and assurance programme,I,A/R,R,C,C,C,C,C,C,C
